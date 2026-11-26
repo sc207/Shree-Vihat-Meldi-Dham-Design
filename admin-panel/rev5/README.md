@@ -26,4 +26,4 @@ All names and figures are invented sample data; counts are consistent across scr
 Checks (`source/render.js`, Playwright): every board — nothing past the right edge, no text under 12 px,
 no clipped text, content fits the frame, 0 console errors. Last run: all 13 clean.
 
-Rebuild: `cd source && npm install && python3 build.py && node render.js` (render.js writes shots next to it).
+Rebuild: `cd source && npm install @fontsource/hind-vadodara@5 @fontsource/noto-serif-gujarati@5 && python3 build.py && node render.js` (render.js writes shots next to it).
