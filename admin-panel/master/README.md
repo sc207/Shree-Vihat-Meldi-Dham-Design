@@ -1,6 +1,24 @@
-# Admin panel — MASTER design v11 (15 Nov 2026)
+# Admin panel — MASTER design v12 (27 Nov 2026)
 
 > **ગુજરાતીમાં:** આ એડમિન પેનલની અંતિમ (માસ્ટર) ડિઝાઇન છે. `meldi-admin-master.html` બ્રાઉઝરમાં ખોલો: ઉપર "Master v5 decisions" વિભાગ, પછી ક્લિક થતો પ્રોટોટાઇપ (ડેસ્કટોપ, ફોન, ટૅબ્લેટ), દરેક સ્ક્રીનની ગેલેરી અને અંદર Claude Code માટેનું પૂરું build brief છે. આ ફાઇલ જૂની Phase C (`../README-FOR-CLAUDE-CODE.md`) કરતાં ઉપર છે.
+
+## v12 (27 Nov 2026) — all 17 pages checked against the live panel
+
+Canvas version `1795720105-1d8c` (v11 = `1795718458-92fa` stays in history for rollback). 383 artboards (86 new, 168 updated). Design only.
+Each page was compared with the live panel code (`development`, b221b9f, 24 Nov); what the live panel has and the design lacked was added (sample data, live wording):
+
+- 01 લૉગિન: first sign-in — new password, authenticator enrol (key + 3 steps), 8 recovery codes.
+- 02 ડેશબોર્ડ: «ઝડપી કામ» (Padhramni request, devotee list, invitations, search).
+- 04 નોંધણી: rev 5 day strip (each day: people, accepted, new); sticky status column; selected rows → «સેવા ફાળવો» and CSV; photo add with consent evidence; internal note.
+- 05 નોંધણી નિયંત્રણ: tabs નોંધણી સ્વીકાર / સ્વયંસેવક ઉપલબ્ધતા; warning %, date-specific limit (+dialog), count check, change history, «મર્યાદા ૦» confirmation.
+- 06 WhatsApp: ઝુંબેશો (list + detail: steps, review rows, second-person approval) and WhatsApp ગ્રુપ (masked links, audited view, member status recorded by a person).
+- 08 પધરામણી: મહિનો view, «કેલેન્ડરમાં ઉમેરો» (Google / .ics), «સમય ટકરાય છે».
+- 09 ભક્ત યાદી: similar-devotee check, archive, link registration.
+- 12 ટીમ: team detail (needs × day, people responsible, roster with move/remove, history, close team), attention list, today's attendance by team.
+- 14 હાજરી: rings per day; QR scan dialog (scan never marks anyone by itself).
+- 16 સેટિંગ: સેટિંગ (values + form fields), વેબસાઇટ સ્થિતિ (read-only), ભૂમિકા અને પરવાનગી, reset password, new recovery codes.
+- 17 સ્થિતિઓ: session ending, offline, changed by someone else, feature off, not found, saving/saved.
+Source: `v12-source/` (ext12.js/css applied to v11 by build12.py; exp12.js renders the boards; mkcanvas12.py builds the canvas).
 
 ## v11 (15 Nov 2026) — Control Centre with toggles, WhatsApp queue and recovery
 
